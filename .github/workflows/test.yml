@@ -1,0 +1,23 @@
+name: Test Formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install and test mri formula
+        run: |
+          brew tap --custom-remote heves-si/tap "$PWD"
+          brew install --verbose heves-si/tap/mri
+          brew test heves-si/tap/mri
+          mri --version
+          mri demo
