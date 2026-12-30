@@ -1,24 +1,24 @@
 class Mri < Formula
   desc "Zero-dependency GGUF and Safetensors checkpoint inspector and weight auditor"
   homepage "https://github.com/heves-si/mri"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/heves-si/mri/releases/download/v0.3.0/mri-macos-arm64.tar.gz"
-      sha256 "3f2547ce6395671a94e2d6f517b56d9dc8590b64f32e0404a77031aa8f5b35ac"
+      url "https://github.com/heves-si/mri/releases/download/v0.3.1/mri-macos-arm64.tar.gz"
+      sha256 "bc4b70992c0b79e33c2f85586782609dcc616932dc861c8ad919aebd92611061"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/heves-si/mri/releases/download/v0.3.0/mri-linux-x86_64.tar.gz"
-      sha256 "6944e51799b9be3f8988c3bd1cbcdbef9e3601bcfc514672382ae1da72ae0eea"
+      url "https://github.com/heves-si/mri/releases/download/v0.3.1/mri-linux-x86_64.tar.gz"
+      sha256 "aa2ff500197d9aa25c1b319d526dfa1f9ad8f7853f4c8cd4c67ffe7732a13e62"
     end
     on_arm do
-      url "https://github.com/heves-si/mri/releases/download/v0.3.0/mri-linux-arm64.tar.gz"
-      sha256 "79cfcc3184edafd5cb9a920f0ca5e142f08b42258d91dab07c8cd0f22799b3c6"
+      url "https://github.com/heves-si/mri/releases/download/v0.3.1/mri-linux-arm64.tar.gz"
+      sha256 "a58daea933ee3fe480efe1cb1d280cbb7ffc05d9b65d2250f0a4557dc34f3532"
     end
   end
 
