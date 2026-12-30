@@ -1,24 +1,24 @@
 class Assay < Formula
   desc "Zero-dependency SIMD inspector, filter, profiler, and auditor for data files"
   homepage "https://github.com/heves-si/assay"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/heves-si/assay/releases/download/v0.2.0/assay-macos-arm64.tar.gz"
-      sha256 "9f04c50e5b503b3ef84de8c3c8852b049a4c5101cd4c98a9a507c15663fd58c7"
+      url "https://github.com/heves-si/assay/releases/download/v0.3.0/assay-macos-arm64.tar.gz"
+      sha256 "f5c5e855899354d5f1e20e3e68b0d0cb4494da2d75d8324af9e66bc504cdecb0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/heves-si/assay/releases/download/v0.2.0/assay-linux-x86_64.tar.gz"
-      sha256 "f0be21e273c723867cc6e3ddddd73a4554c158e8eef0dfe4a0c4ead8fbc88c8a"
+      url "https://github.com/heves-si/assay/releases/download/v0.3.0/assay-linux-x86_64.tar.gz"
+      sha256 "93e568603d58c2ed04ffea7c7d62ac797d2477c3fd6ed104f3b781527ffb2971"
     end
     on_arm do
-      url "https://github.com/heves-si/assay/releases/download/v0.2.0/assay-linux-arm64.tar.gz"
-      sha256 "bf8efd84738d82c081a3fdb9735619497fc5abcf994eccb23e9e8f8c834693be"
+      url "https://github.com/heves-si/assay/releases/download/v0.3.0/assay-linux-arm64.tar.gz"
+      sha256 "4d62ffe06473e5f9146f4d4de72b29acd99af41a36ae7111800dd379459f4409"
     end
   end
 
