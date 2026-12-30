@@ -10,11 +10,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, ubuntu-24.04]
+        os: [macos-14, ubuntu-24.04]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      - name: Install and test mri formula
+      - name: Install and test formulas
         run: |
           if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
             eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
@@ -24,3 +24,7 @@ jobs:
           brew test heves-si/tap/mri
           mri --version
           mri demo
+          brew install --verbose heves-si/tap/assay
+          brew test heves-si/tap/assay
+          assay --version
+          assay demo
